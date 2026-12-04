@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Grayscale/Grayscale.vcxproj" Id="c39379b8-0823-472f-b03a-bcac5644be2a" />
+</Solution>

@@ -34,7 +34,6 @@ All three image dimensions successfully passed the correctness checks.
 
 ## 3. Demonstration Videos
 
-The following videos demonstrate the source code, compilation, and execution of the C and x86-64 Assembly programs.
+The following video demonstrate the source code, compilation, and execution of the C and x86-64 Assembly programs.
 
-- **Video 1 – Source Code and Explanation:** [Insert Video Link]
-- **Video 2 – Compilation and Execution:** [Insert Video Link]
+- **Presentation Video** [https://drive.google.com/file/d/1bMg6nE7VP629cR0vmm_xtyRCRFuKHrGF/view?usp=sharing]
